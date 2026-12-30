@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tropical Travellers Park Mareeba – serviced accommodation at 3 Kenneally Road, Mareeba, Queensland. Contact the park for booking enquiries.">
+<title>Tropical Travellers Park Mareeba | Queensland Accommodation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --forest:#173f35;
+ --green:#285b48;
+ --lime:#b4c77b;
+ --sand:#e8d9bd;
+ --cream:#faf8f1;
+ --ink:#25372f;
+ --muted:#718078;
+ --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);line-height:1.65;background:white}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:var(--forest);color:#edf2e9;padding:9px 0;font-size:11px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a:hover{color:var(--lime)}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 20px #102c2010}
+.nav{height:85px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{width:47px;height:47px;border-radius:50%;background:var(--forest);color:var(--lime);display:grid;place-items:center;font-size:23px}
+.brand-text{font:20px/1.1 'Playfair Display';color:var(--forest)}
+.brand-text small{display:block;font:9px 'DM Sans';letter-spacing:2.5px;color:#9a9d69;margin-top:6px}
+.navlinks{display:flex;align-items:center;gap:26px;font-size:12px;font-weight:700}
+.navlinks a:hover{color:#82974f}
+.nav-cta,.btn{display:inline-block;background:var(--forest);color:white;padding:13px 21px;font-size:11px;font-weight:700;letter-spacing:1px;transition:.25s}
+.nav-cta:hover,.btn:hover{background:#477a59;transform:translateY(-2px)}
+.menu-btn{display:none;background:none;border:0;font-size:25px;color:var(--forest);cursor:pointer}
+.hero{min-height:690px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(14,47,36,.84),rgba(14,47,36,.48),rgba(14,47,36,.12)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:700px;color:white;padding:100px 0}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--lime);font-weight:700;margin-bottom:18px}
+.hero h1{font:clamp(43px,6vw,76px)/1.08 'Playfair Display';margin-bottom:24px}
+.hero p{font-size:15px;color:#edf1e9;max-width:550px;margin-bottom:30px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn{background:var(--lime);color:var(--forest)}
+.btn-outline{display:inline-block;padding:12px 20px;border:1px solid white;color:white;font-size:11px;font-weight:700;letter-spacing:1px}
+.btn-outline:hover{background:white;color:var(--forest)}
+.hero-bottom{margin-top:45px;font-size:11px;color:#e1e8dc;letter-spacing:1px}
+.intro{padding:100px 0;background:var(--cream)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.intro-photo{height:465px;position:relative}
+.intro-photo img{width:100%;height:100%;object-fit:cover}
+.intro-photo:after{content:"";position:absolute;inset:15px -15px -15px 15px;border:1px solid var(--lime);z-index:0;pointer-events:none}
+.intro-photo img{position:relative;z-index:1}
+.section-label{font-size:11px;letter-spacing:3px;color:#879b55;font-weight:700;margin-bottom:15px}
+h2{font:clamp(32px,4vw,47px)/1.2 'Playfair Display';color:var(--forest);margin-bottom:20px}
+.intro-copy p,.section-intro{font-size:14px;color:var(--muted);margin-bottom:17px}
+.text-link{display:inline-block;color:var(--forest);font-size:11px;font-weight:700;letter-spacing:1px;border-bottom:1px solid var(--lime);padding-bottom:6px;margin-top:10px}
+.feature-strip{background:var(--forest);color:white;padding:33px 0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.feature{text-align:center;padding:8px}
+.feature-icon{font-size:25px;color:var(--lime);margin-bottom:8px}
+.feature strong{display:block;font:18px 'Playfair Display';margin-bottom:5px}
+.feature span{font-size:11px;color:#d1dfd4}
+.stay-section{padding:100px 0}
+.section-head{text-align:center;max-width:680px;margin:0 auto 45px}
+.stay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
+.stay-card{background:var(--cream);overflow:hidden;transition:.3s}
+.stay-card:hover{transform:translateY(-6px);box-shadow:0 15px 30px #193f3517}
+.stay-photo{height:235px;overflow:hidden;position:relative}
+.stay-photo img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.stay-card:hover img{transform:scale(1.05)}
+.stay-info{padding:23px}
+.stay-info h3{font:22px 'Playfair Display';color:var(--forest);margin-bottom:9px}
+.stay-info p{font-size:12px;color:var(--muted)}
+.stay-info small{display:block;color:#8b805f;font-size:10px;margin-top:13px}
+.stay-bottom{text-align:center;margin-top:40px}
+.stay-bottom p{font-size:13px;color:var(--muted);margin-bottom:15px}
+.experience{background:var(--forest);color:white;padding:90px 0}
+.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.experience h2{color:white}
+.experience p{font-size:14px;color:#d0ded5;margin-bottom:17px}
+.experience-photo{height:380px}
+.experience-photo img{width:100%;height:100%;object-fit:cover}
+.experience .btn{background:var(--lime);color:var(--forest);margin-top:12px}
+.gallery{background:var(--cream);padding:100px 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:11px}
+.gallery-grid figure{overflow:hidden;position:relative}
+.gallery-grid figure:first-child{grid-column:span 2;grid-row:span 2}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gallery-grid figure:hover img{transform:scale(1.07)}
+.gallery-grid figure:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0006)}
+.gallery-grid figcaption{position:absolute;z-index:1;bottom:12px;left:14px;color:white;font-size:11px}
+.gallery-note{text-align:center;font-size:11px;color:#879188;margin-top:20px}
+.mareeba{padding:100px 0}
+.mareeba-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.mareeba-photo{height:410px}
+.mareeba-photo img{width:100%;height:100%;object-fit:cover}
+.mareeba-copy p{font-size:14px;color:var(--muted);margin-bottom:15px}
+.contact{padding:95px 0;background:#f1f2e9}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}
+.contact-item{display:flex;gap:15px;margin:25px 0}
+.contact-icon{width:44px;height:44px;background:#dfe6d4;color:var(--forest);display:grid;place-items:center;font-size:19px;flex-shrink:0}
+.contact-item strong{display:block;font-size:11px;color:var(--forest);margin-bottom:4px}
+.contact-item span,.contact-item a{font-size:13px;color:#66756b;overflow-wrap:anywhere}
+.social{display:inline-block;background:var(--forest);color:white;padding:12px 18px;font-size:11px;font-weight:700;margin-top:12px}
+.map-frame{background:white;padding:9px;box-shadow:0 10px 30px #183e3515}
+.map{height:390px;width:100%;border:0;display:block}
+.directions{display:inline-block;margin-top:12px;color:var(--forest);font-size:11px;font-weight:700;border-bottom:1px solid var(--lime);padding-bottom:5px}
+.booking-banner{background:#e2e8d7;padding:55px 0}
+.booking-inner{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+.booking-inner h2{font-size:33px;margin-bottom:8px}
+.booking-inner p{font-size:13px;color:#65756a}
+.tech-promo{padding:80px 0;background:#e9e4d6}
+.tech-box{background:white;border-left:5px solid var(--lime);padding:50px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tech-box h2{font-size:36px}
+.tech-box p{font-size:13px;color:#6b7770;margin-bottom:10px}
+.tech-price{font:43px 'Playfair Display';color:var(--forest);margin:16px 0}
+.tech-price small{font:12px 'DM Sans';color:#778078}
+.tech-benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0;font-size:12px;color:#56645b}
+.tech-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tech-actions a{padding:12px 15px;font-size:10px;letter-spacing:.5px;font-weight:700}
+.tech-primary{background:var(--forest);color:white}
+.tech-secondary{border:1px solid var(--forest);color:var(--forest)}
+footer{background:#143329;color:#d6e0d8;padding:65px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:40px;padding-bottom:40px}
+.footer-brand{font:25px 'Playfair Display';color:white;margin-bottom:14px}
+footer p,footer a{font-size:12px;color:#afc0b5}
+footer h4{font-size:11px;letter-spacing:2px;color:var(--lime);margin-bottom:17px}
+footer ul{list-style:none}
+footer li{margin:9px 0}
+footer a:hover{color:white}
+.footer-bottom{border-top:1px solid #ffffff20;padding-top:25px;text-align:center;color:#9eafa3;font-size:11px}
+.footer-bottom a{color:var(--lime)}
+.whatsapp{position:fixed;right:22px;bottom:22px;width:57px;height:57px;border-radius:50%;background:#20b965;color:white;display:grid;place-items:center;font-size:26px;z-index:30;box-shadow:0 5px 20px #0003}
+.popup{position:fixed;inset:0;background:#10271fdc;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.popup-card{background:white;width:100%;max-width:470px;text-align:center;padding:40px 34px;box-shadow:0 20px 70px #0004}
+.popup-logo{font:27px 'Playfair Display';color:var(--forest)}
+.popup-kicker{font-size:10px;letter-spacing:3px;color:#829b56;margin:5px 0 22px}
+.popup-card h2{font-size:29px}
+.popup-card p{font-size:13px;color:#68756b;margin:12px 0}
+.popup-contact{margin:20px 0;font-size:12px;color:var(--forest)}
+.popup-contact a{color:#66813e;font-weight:700}
+.popup-card .btn{width:100%;margin-top:10px;cursor:pointer;border:0}
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:85px;left:0;right:0;background:white;padding:25px 5%;flex-direction:column;align-items:flex-start;box-shadow:0 10px 20px #0001}
+ .navlinks.show{display:flex}
+ .menu-btn{display:block}
+ .nav-cta{display:none}
+ .intro-grid,.experience-grid,.mareeba-grid,.contact-grid,.tech-box{grid-template-columns:1fr}
+ .intro-grid{gap:40px}
+ .stay-grid{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .hero{min-height:590px}
+ .hero-content{padding:75px 0}
+ .feature-grid{grid-template-columns:1fr}
+ .stay-grid,.footer-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:135px;gap:7px}
+ .gallery-grid figure:first-child{grid-column:span 2;grid-row:span 2}
+ .intro,.stay-section,.gallery,.mareeba,.contact{padding:70px 0}
+ .intro-photo{height:330px}
+ .experience-photo{height:280px}
+ .map{height:300px}
+ .tech-box{padding:28px 22px}
+ .tech-box h2{font-size:30px}
+ .booking-inner h2{font-size:27px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+ <div class="container">
+  <span>3 Kenneally Rd, Mareeba QLD 4880, Australia</span>
+  <span><a href="tel:+61467804373">Call +61 467 804 373</a> &nbsp; | &nbsp; <a href="mailto:bookings@tropicaltravellerspark.com.au">Email the park</a></span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home">
+   <div class="brand-icon">☀</div>
+   <div class="brand-text">Tropical Travellers Park<small>MAREEBA · QUEENSLAND</small></div>
+  </a>
+  <nav class="navlinks" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#accommodation">ACCOMMODATION</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+  <a href="#contact" class="nav-cta">ENQUIRE NOW</a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Welcome to Mareeba · Tropical North Queensland</div>
+   <h1>Make Your Next Stop A Memorable One.</h1>
+   <p>Discover Tropical Travellers Park Mareeba, a place to pause, unwind and enjoy the journey through Queensland.</p>
+   <div class="hero-actions">
+    <a class="btn" href="#contact">MAKE AN ENQUIRY</a>
+    <a class="btn-outline" href="#accommodation">EXPLORE THE PARK</a>
+   </div>
+   <div class="hero-bottom">A PLACE TO STAY · A PLACE TO UNWIND · MAREEBA, QLD</div>
+  </div>
+ </div>
+</section>
+
+<section class="intro" id="about">
+ <div class="container intro-grid">
+  <div class="intro-photo">
+   <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1100&q=85" alt="Relaxing tropical accommodation surroundings">
+  </div>
+  <div class="intro-copy">
+   <div class="section-label">A WARM QUEENSLAND WELCOME</div>
+   <h2>Your Journey, Your Stay, Your Own Little Escape.</h2>
+   <p>Welcome to Tropical Travellers Park Mareeba. Whether you are travelling through the region or planning a stay in Mareeba, this website is your starting point for discovering the park.</p>
+   <p>Located at 3 Kenneally Road, the park offers a convenient contact point for accommodation enquiries in Mareeba.</p>
+   <p>For details about accommodation options, availability and facilities, contact the park directly.</p>
+   <a href="#contact" class="text-link">GET IN TOUCH WITH THE PARK →</a>
+  </div>
+ </div>
+</section>
+
+<section class="feature-strip">
+ <div class="container feature-grid">
+  <div class="feature">
+   <div class="feature-icon">🌴</div>
+   <strong>Tropical Surroundings</strong>
+   <span>Enjoy the relaxed character of North Queensland.</span>
+  </div>
+  <div class="feature">
+   <div class="feature-icon">📍</div>
+   <strong>Mareeba Location</strong>
+   <span>Find the park at Kenneally Road, Mareeba.</span>
+  </div>
+  <div class="feature">
+   <div class="feature-icon">✉</div>
+   <strong>Direct Enquiries</strong>
+   <span>Contact the team for stay information.</span>
+  </div>
+ </div>
+</section>
+
+<section class="stay-section" id="accommodation">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-label">A PLACE TO STAY</div>
+   <h2>Explore Your Stay Possibilities</h2>
+   <p class="section-intro">A visual introduction to the relaxed accommodation experience this website concept celebrates. Please contact the park to confirm actual accommodation options and availability.</p>
+  </div>
+  <div class="stay-grid">
+   <article class="stay-card">
+    <div class="stay-photo">
+     <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=850&q=80" alt="Comfortable accommodation interior">
+    </div>
+    <div class="stay-info">
+     <h3>Comfortable Stays</h3>
+     <p>A welcoming place to settle in and enjoy a break from the road.</p>
+     <small>Illustrative accommodation photograph</small>
+    </div>
+   </article>
+   <article class="stay-card">
+    <div class="stay-photo">
+     <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=850&q=80" alt="Relaxing bedroom interior">
+    </div>
+    <div class="stay-info">
+     <h3>Relax & Recharge</h3>
+     <p>Take a moment to slow down and enjoy a change of scenery.</p>
+     <small>Illustrative accommodation photograph</small>
+    </div>
+   </article>
+   <article class="stay-card">
+    <div class="stay-photo">
+     <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=850&q=80" alt="Peaceful nature and landscape">
+    </div>
+    <div class="stay-info">
+     <h3>Enjoy The Outdoors</h3>
+     <p>Find inspiration in the natural beauty of tropical Queensland.</p>
+     <small>Illustrative travel photograph</small>
+    </div>
+   </article>
+  </div>
+  <div class="stay-bottom">
+   <p>For current accommodation details, rates and availability, contact the park directly.</p>
+   <a class="btn" href="tel:+61467804373">CALL +61 467 804 373</a>
+  </div>
+ </div>
+</section>
+
+<section class="experience">
+ <div class="container experience-grid">
+  <div>
+   <div class="section-label">THE TRAVELLER EXPERIENCE</div>
+   <h2>Take The Scenic Route. Enjoy The Journey.</h2>
+   <p>Every journey has its own highlights. Mareeba offers a North Queensland setting for travellers exploring the region.</p>
+   <p>Make Tropical Travellers Park your accommodation enquiry starting point and get in touch to discuss your planned stay.</p>
+   <a class="btn" href="#contact">CONTACT THE PARK</a>
+  </div>
+  <div class="experience-photo">
+   <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1100&q=85" alt="Tropical Queensland inspired scenic landscape">
+  </div>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-label">PHOTO GALLERY</div>
+   <h2>Explore The Tropical Feeling</h2>
+   <p class="section-intro">A collection of travel, accommodation, nature and outdoor inspiration.</p>
+  </div>
+  <div class="gallery-grid">
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85" alt="Beautiful natural landscape"><figcaption>Discover the outdoors</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=700&q=80" alt="Accommodation interior"><figcaption>Relaxing stays</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=80" alt="Mountain and lake scenery"><figcaption>Natural scenery</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=80" alt="Comfortable bedroom"><figcaption>Comfort and rest</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=80" alt="Scenic travel landscape"><figcaption>Travel inspiration</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt="Green natural surroundings"><figcaption>Green surroundings</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=700&q=80" alt="Holiday accommodation"><figcaption>Holiday atmosphere</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=80" alt="Wooden holiday cabin"><figcaption>Accommodation ideas</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=80" alt="Sunrise over a landscape"><figcaption>Beautiful mornings</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="Forest and nature"><figcaption>Nature escapes</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="Open road and landscape"><figcaption>On the road</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=80" alt="Peaceful scenic destination"><figcaption>Explore more</figcaption></figure>
+  </div>
+  <p class="gallery-note">All gallery photographs are illustrative stock images and are not verified photographs of Tropical Travellers Park.</p>
+ </div>
+</section>
+
+<section class="mareeba">
+ <div class="container mareeba-grid">
+  <div class="mareeba-photo">
+   <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=85" alt="Queensland inspired landscape">
+  </div>
+  <div class="mareeba-copy">
+   <div class="section-label">HELLO, MAREEBA</div>
+   <h2>Discover A Different Side Of Queensland.</h2>
+   <p>Mareeba is a North Queensland destination with a distinctive regional character. Whether you are travelling for a short break or passing through the area, make time to enjoy the journey.</p>
+   <p>Tropical Travellers Park is located at 3 Kenneally Road, Mareeba QLD 4880.</p>
+   <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=-17.0125141%2C145.4308752" target="_blank" rel="noopener">FIND THE PARK ON MAPS →</a>
+  </div>
+ </div>
+</section>
+
+<section class="booking-banner">
+ <div class="container booking-inner">
+  <div>
+   <h2>Planning A Stay In Mareeba?</h2>
+   <p>Get in touch with Tropical Travellers Park for booking enquiries.</p>
+  </div>
+  <a class="btn" href="mailto:bookings@tropicaltravellerspark.com.au">SEND AN ENQUIRY</a>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container contact-grid">
+  <div>
+   <div class="section-label">GET IN TOUCH</div>
+   <h2>We'd Love To Hear From You.</h2>
+   <p class="section-intro">For booking enquiries and information about the park, please contact the team directly.</p>
+   <div class="contact-item">
+    <div class="contact-icon">⌖</div>
+    <div><strong>ADDRESS</strong><span>3 Kenneally Rd, Mareeba QLD 4880, Australia</span></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">☎</div>
+    <div><strong>PHONE</strong><a href="tel:+61467804373">+61 467 804 373</a></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">✉</div>
+    <div><strong>EMAIL</strong><a href="mailto:bookings@tropicaltravellerspark.com.au">bookings@tropicaltravellerspark.com.au</a></div>
+   </div>
+   <a class="social" href="https://www.facebook.com/tropicaltravellerspark/" target="_blank" rel="noopener">f &nbsp; FOLLOW ON FACEBOOK</a>
+  </div>
+  <div>
+   <div class="map-frame">
+    <iframe class="map" title="Tropical Travellers Park Mareeba map" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=-17.0125141,145.4308752&output=embed"></iframe>
+   </div>
+   <a class="directions" href="https://www.google.com/maps/search/?api=1&query=-17.0125141%2C145.4308752" target="_blank" rel="noopener">GET DIRECTIONS →</a>
+  </div>
+ </div>
+</section>
+
+<section class="tech-promo">
+ <div class="container">
+  <div class="tech-box">
+   <div>
+    <div class="section-label">GROW YOUR BUSINESS ONLINE</div>
+    <h2>LOVE THIS WEBSITE?</h2>
+    <h2 style="font-size:29px">We Can Build A Similar Or Even Better Website For You.</h2>
+    <p>Give your business a professional online presence with your own custom domain, such as <strong>yourbusiness.com.au</strong>.</p>
+    <div class="tech-price">A$299 <small>starting price · first year</small></div>
+    <p><strong>Renewal 60% OFF</strong></p>
+    <div class="tech-benefits">
+     <span>✓ Custom domain</span>
+     <span>✓ Brand protection</span>
+     <span>✓ 24/7 online presence</span>
+     <span>✓ Booking & enquiry management</span>
+     <span>✓ Organic visibility</span>
+     <span>✓ Mobile-friendly website</span>
+     <span>✓ Business credibility</span>
+     <span>✓ More opportunities</span>
+    </div>
+    <div class="tech-actions">
+     <a class="tech-primary" href="https://wa.me/61342361236" target="_blank" rel="noopener">BUILD MY WEBSITE</a>
+     <a class="tech-secondary" href="https://technizen.com.au/pay299" target="_blank" rel="noopener">GET THIS TEMPLATE</a>
+     <a class="tech-secondary" href="https://technizen.com.au/promo" target="_blank" rel="noopener">BROWSE OTHER TEMPLATES</a>
+    </div>
+   </div>
+   <div>
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85" alt="Website design and digital business workspace" style="width:100%;height:300px;object-fit:cover">
+    <p style="font-size:11px;margin-top:10px">A professional website makes your business easier to discover and contact.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <div class="footer-brand">Tropical Travellers Park</div>
+    <p>A serviced accommodation website concept for Tropical Travellers Park Mareeba, Queensland.</p>
+   </div>
+   <div>
+    <h4>QUICK LINKS</h4>
+    <ul>
+     <li><a href="#home">Home</a></li>
+     <li><a href="#about">About</a></li>
+     <li><a href="#accommodation">Accommodation</a></li>
+     <li><a href="#gallery">Gallery</a></li>
+     <li><a href="#contact">Contact</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>CONTACT</h4>
+    <ul>
+     <li><a href="tel:+61467804373">+61 467 804 373</a></li>
+     <li><a href="mailto:bookings@tropicaltravellerspark.com.au">bookings@tropicaltravellerspark.com.au</a></li>
+     <li>3 Kenneally Rd, Mareeba QLD 4880, Australia</li>
+     <li><a href="https://www.facebook.com/tropicaltravellerspark/" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+ </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/61342361236" target="_blank" rel="noopener" aria-label="Contact Technizen Solutions on WhatsApp">☏</a>
+
+<div class="popup" id="techPopup">
+ <div class="popup-card">
+  <div class="popup-logo">Technizen Solutions</div>
+  <div class="popup-kicker">WEBSITE DESIGN & DEVELOPMENT</div>
+  <h2>A Website Concept Created For You.</h2>
+  <p>This is a sample website concept developed by Technizen Solutions. All rights to this sample website concept and its design are reserved by Technizen Solutions.</p>
+  <div class="popup-contact">
+   <p><a href="https://technizen.com.au/" target="_blank" rel="noopener">technizen.com.au</a></p>
+   <p><a href="https://wa.me/61342361236" target="_blank" rel="noopener">WhatsApp: +61 3 4236 1236</a></p>
+   <p><a href="https://technizen.com.au/promo" target="_blank" rel="noopener">Explore website packages</a></p>
+  </div>
+  <button class="btn" onclick="closePopup()">CONTINUE TO WEBSITE</button>
+ </div>
+</div>
+
+<script>
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+document.querySelectorAll(".navlinks a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
+</body>
+</html>
